@@ -1,4 +1,5 @@
-const postgres = require("postgres");
+// The driver is an ES module: from CommonJS its function is the default export.
+const postgres = require("postgres").default;
 
 // The app's Postgres (t4a: the shared Postgres 18, database `mk-automation`). Replaces the
 // SQLite file patrik.db; src/sqliteImport.js copies an old file in once, at boot.
